@@ -14,6 +14,9 @@ function App() {
         <p className="mt-3 text-slate-600">
           안녕하세요 !
         </p>
+        <p className="mt-3 text-slate-600">
+          최유림 왔다갑니다!! 새해 복 많이 받으시고 2027년도 행복하세요.
+        </p>
         <button
           type="button"
           onClick={() => setCount((c) => c + 1)}
