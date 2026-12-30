@@ -8,7 +8,11 @@ function App() {
       <div className="text-center">
         <h1 className="text-4xl font-bold text-slate-900">baewha</h1>
         <p className="mt-3 text-slate-600">
-          React + Vite + Tailwind CSS 환경이 준비되었습니다. 조재은이 만든 웹입니다.
+          React + Vite + Tailwind CSS 환경이 준비되었습니다.
+           조재은이 만든 웹입니다.
+        </p>
+        <p className="mt-3 text-slate-600">
+          안녕하세요 !
         </p>
         <button
           type="button"
